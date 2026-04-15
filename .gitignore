@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+secrets/*.env
+!secrets/*.env.tpl
+data/*.db
+data/*.sqlite*
+data/state/
+*.log
+.DS_Store
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/

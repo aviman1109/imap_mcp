@@ -1,0 +1,10 @@
+[
+  {
+    "name": "garmin-livetrack",
+    "mailbox": "INBOX",
+    "criteria": "FROM \"noreply@garmin.com\" SUBJECT \"LiveTrack\" UNSEEN",
+    "webhook_url": "http://host.docker.internal:5678/webhook/livetrack-mail",
+    "mark_read": true,
+    "move_to": null
+  }
+]
