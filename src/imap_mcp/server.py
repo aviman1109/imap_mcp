@@ -8,6 +8,8 @@ import sys
 
 import uvicorn
 from mcp.server.fastmcp import FastMCP
+
+from imap_mcp.otel import setup_otel
 from mcp.server.transport_security import TransportSecuritySettings
 from starlette.requests import Request
 from starlette.responses import JSONResponse
@@ -164,6 +166,7 @@ async def health(_req: Request) -> JSONResponse:
 
 
 def main() -> None:
+    setup_otel()
     log.info("IMAP MCP starting on %s:%d (mcp=%s)", HOST, PORT, MCP_PATH)
 
     async def run() -> None:
